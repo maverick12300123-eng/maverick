@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="https://ssl.gstatic.com/images/branding/product/1x/drive_2020q4_32dp.png">
+    <title>My Drive - Google Drive</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;800&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="heavy-fx-layer">
+        <canvas id="particle-canvas"></canvas>
+        <div class="vignette"></div>
+        <div class="noise-overlay"></div>
+    </div>
+
+    <nav class="mega-nav">
+        <div class="status-bars">
+            <div class="stat">MEM: <span id="mem-val">---</span></div>
+            <div class="stat">THR: <span id="thread-val">ACTIVE</span></div>
+        </div>
+        <div class="center-brand">MAV L // OMEGA</div>
+        <button id="panic-btn" class="panic">FORCE STEALTH</button>
+    </nav>
+
+    <main class="viewport">
+        <div class="hero-block">
+            <h1 class="glitch-title" data-text="MAVERICK">MAVERICK</h1>
+            <div class="console-box" id="console">
+                <p class="cmd">> INITIALIZING OMEGA KERNEL...</p>
+            </div>
+        </div>
+
+        <div class="search-reinforced">
+            <input type="text" id="omni-input" placeholder="EXECUTE COMMAND OR URL..." spellcheck="false">
+            <div class="input-glow"></div>
+        </div>
+
+        <div class="bento-matrix">
+            <div class="tile large" data-url="https://poki.com">
+                <div class="tile-inner">
+                    <span class="label">VAULT_01</span>
+                    <h3>STUDY HUB</h3>
+                    <p>High-priority asset access.</p>
+                </div>
+            </div>
+            <div class="tile" data-url="https://discord.com">
+                <div class="tile-inner">
+                    <h3>COMMS</h3>
+                    <p>Secure Node.</p>
+                </div>
+            </div>
+            <div class="tile" data-url="https://youtube.com">
+                <div class="tile-inner">
+                    <h3>MEDIA</h3>
+                    <p>Stream Bypass.</p>
+                </div>
+            </div>
+            <div class="tile" id="stress-toggle">
+                <div class="tile-inner">
+                    <h3>STRESS TEST</h3>
+                    <p id="stress-stat">ENGINE: IDLE</p>
+                </div>
+            </div>
+            <div class="tile" onclick="location.reload()">
+                <div class="tile-inner">
+                    <h3>REBOOT</h3>
+                    <p>Flush Cache.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div id="frame-portal" class="hidden">
+        <div class="portal-header">
+            <span id="portal-url">SECURE_TUNNEL</span>
+            <button onclick="closePortal()">TERMINATE</button>
+        </div>
+        <iframe id="portal-frame"></iframe>
+    </div>
+
+    <script src="./script.js" defer></script>
+</body>
+</html>
